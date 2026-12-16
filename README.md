@@ -15,5 +15,7 @@ Cisco Packet Tracer labs from my CCNA preparation (ITN, SRWE).
 | 09 | dhcp | DHCP |
 | 10 | acl | Access Control Lists |
 | 11 | nat | NAT |
+| 12 | hsrp | First Hop Redundancy Protocol (HSRP) |
+| 13 | ospf | Single-Area OSPF routing |
 
 Tools: Cisco Packet Tracer
